@@ -1,0 +1,16 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: DataPlane
+metadata:
+  name: default
+  namespace: default
+spec:
+  planeID: "default-dataplane"
+  clusterAgent:
+    clientCA:
+      value: |
+        PLACEHOLDER_CA_CERT
+  gateway:
+    organizationVirtualHost: "openchoreoapis.internal"
+    publicVirtualHost: "openchoreoapis.localhost"
+    secretStoreRef:
+      name: default
