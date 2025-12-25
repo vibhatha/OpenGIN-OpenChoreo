@@ -8,5 +8,5 @@ spec:
   clusterAgent:
     clientCA:
       value: |
-        PLACEHOLDER_CA_CERT
+        CA_CERT_PLACEHOLDER
   observerURL: http://observer.openchoreo-observability-plane.svc.cluster.local:8080

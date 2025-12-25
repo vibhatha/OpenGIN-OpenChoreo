@@ -9,4 +9,4 @@ spec:
     name: openchoreo-selfsigned-issuer
     kind: ClusterIssuer
   dnsNames:
-  - "*.openchoreoapis.localhost"
+    - "*.openchoreoapis.localhost"

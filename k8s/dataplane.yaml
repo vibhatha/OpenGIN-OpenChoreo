@@ -8,9 +8,9 @@ spec:
   clusterAgent:
     clientCA:
       value: |
-        PLACEHOLDER_CA_CERT
+        CA_CERT_PLACEHOLDER
   gateway:
     organizationVirtualHost: "openchoreoapis.internal"
     publicVirtualHost: "openchoreoapis.localhost"
-    secretStoreRef:
-      name: default
+  secretStoreRef:
+    name: default

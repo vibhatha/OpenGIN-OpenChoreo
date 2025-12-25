@@ -8,4 +8,4 @@ spec:
   clusterAgent:
     clientCA:
       value: |
-        PLACEHOLDER_CA_CERT
+        CA_CERT_PLACEHOLDER
